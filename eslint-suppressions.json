@@ -1,0 +1,7 @@
+{
+  "src/App.tsx": {
+    "@typescript-eslint/await-thenable": {
+      "count": 1
+    }
+  }
+}
